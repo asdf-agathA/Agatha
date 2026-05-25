@@ -1,0 +1,107 @@
+body{
+    background-color:#5a0e0e;
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+    box-shadow:0 2px 10px rgba(0,0,0,0.5);
+}
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:bold;
+    letter-spacing:2px;
+    color:#ff4d4d !important;
+}
+
+.nav-link{
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:#ff4d4d !important;
+}
+
+/* CARROSSEL */
+.carousel-item{
+    height:500px;
+    background-size:cover;
+    background-position:center;
+    position:relative;
+}
+
+.slide1{
+    background-image:url('https://escotilha.com.br/wp-content/uploads/2019/01/You_poster-e1547994764442.jpg');
+}
+
+.slide2{
+    background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPMBX_TplXZEAv3lNOt6Gp1yj3ZM9q-84-CA&s');
+}
+
+.slide3{
+    background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgbP3b3UPGImNT7OUpVesJWvFenuTiFd82Rg&s');
+}
+
+/* SOBREPOSIÇÃO ESCURA */
+.overlay{
+    background:rgba(0,0,0,0.6);
+    width:100%;
+    height:100%;
+}
+
+/* TEXTO DO CARROSSEL */
+.carousel-caption{
+    background:rgba(0,0,0,0.4);
+    padding:20px;
+    border-radius:15px;
+}
+
+.carousel-caption h1{
+    font-size:50px;
+    font-weight:bold;
+    text-shadow:2px 2px 10px black;
+}
+
+.carousel-caption p{
+    font-size:20px;
+}
+
+/* CONTEÚDO */
+.container h2{
+    font-size:40px;
+    margin-bottom:20px;
+    font-weight:bold;
+}
+
+.container p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* BOTÃO */
+.btn-danger{
+    background:#b30000;
+    border:none;
+    transition:0.3s;
+}
+
+.btn-danger:hover{
+    background:#ff1a1a;
+    transform:scale(1.05);
+}
+
+/* RODAPÉ */
+footer{
+    background:#88040494;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+    border-top:2px solid #ff4d4d;
+}
+
+footer small{
+    color:#d9d9d9;
+}
